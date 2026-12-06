@@ -1,0 +1,34 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+
+    "DigestSchedule": "0 5 * * * *",
+
+    "Digest__ChannelIds": "UCxxxxxxxxxxxxxxxxxxxxxx,UCyyyyyyyyyyyyyyyyyyyyyy",
+    "Digest__Interests": "architektura oprogramowania, .NET, Azure, praktyczne zastosowania AI, agenci AI",
+    "Digest__Language": "polski",
+    "Digest__ImportanceThreshold": "7",
+    "Digest__MaxVideosPerRun": "5",
+    "Digest__MaxTranscriptChars": "250000",
+    "Digest__SkipShorts": "true",
+    "Digest__MaxAttemptsPerVideo": "3",
+    "Digest__MonthlyBudgetUsd": "2.00",
+    "Digest__WarnAtFraction": "0.8",
+    "Digest__ClaudeModel": "claude-haiku-5-5",
+    "Digest__ClaudeInputPricePerMTok": "0.10",
+    "Digest__ClaudeOutputPricePerMTok": "0.50",
+    "Digest__ClaudeMaxOutputTokens": "800",
+    "Digest__GeminiModel": "gemini-3.6-flash",
+    "Digest__Notifier": "Telegram",
+
+    "Secrets__AnthropicApiKey": "sk-ant-...",
+    "Secrets__SupadataApiKey": "",
+    "Secrets__GeminiApiKey": "",
+    "Secrets__TelegramBotToken": "",
+    "Secrets__TelegramChatId": "",
+    "Secrets__CallMeBotPhone": "+48...",
+    "Secrets__CallMeBotApiKey": ""
+  }
+}
